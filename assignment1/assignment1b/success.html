@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #fafafa, #fdfbfb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 420px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+
+        .details {
+            margin-top: 15px;
+        }
+
+        .details p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #ff5e62;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background: #ff5e62;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e14c4f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🎉 Registration Successful!</h2>
+
+        <div class="details" id="userDetails">
+            <!-- User data will appear here -->
+        </div>
+
+        <button onclick="goBack()">Go to Home</button>
+    </div>
+
+    <script>
+
+        const user = JSON.parse(localStorage.getItem("currentUser"));
+
+        if (user) {
+            document.getElementById("userDetails").innerHTML = `
+                <p><span class="label">Name:</span> ${user.name}</p>
+                <p><span class="label">Email:</span> ${user.email}</p>
+                <p><span class="label">Phone:</span> ${user.phone}</p>
+                <p><span class="label">DOB:</span> ${user.dob}</p>
+                <p><span class="label">Gender:</span> ${user.gender}</p>
+                <p><span class="label">Address:</span> ${user.address}</p>
+            `;
+        }
+
+        function goBack() {
+            window.location.href = "index.html";
+        }
+
+    </script>
+
+</body>
+</html>

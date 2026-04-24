@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ember & Oak — Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Grain Texture Overlay -->
+  <div class="grain"></div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <nav class="nav">
+      <span class="nav-logo">EMBER &amp; OAK</span>
+      <ul class="nav-links">
+        <li><a href="#starters">Starters</a></li>
+        <li><a href="#mains">Mains</a></li>
+        <li><a href="#desserts">Desserts</a></li>
+        <li><a href="#drinks">Drinks</a></li>
+      </ul>
+      <a href="#reserve" class="nav-cta">Reserve</a>
+    </nav>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2009 · Fire-Kissed Cuisine</p>
+      <h1 class="hero-title">A Menu<br/><em>Written by</em><br/>Flame</h1>
+      <p class="hero-sub">Seasonal ingredients. Wood-fire technique. Uncompromising craft.</p>
+      <a href="#starters" class="hero-btn">Explore the Menu ↓</a>
+    </div>
+    <div class="hero-scroll-hint">Scroll</div>
+  </header>
+
+  <!-- Category Filter -->
+  <section class="filter-bar">
+    <div class="filter-inner">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Mains</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+  </section>
+
+  <main class="menu-wrapper">
+
+    <!-- STARTERS -->
+    <section class="menu-section" id="starters" data-section="starters">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2>Starters</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="starters">
+          <div class="card-top">
+            <div class="card-emoji">🦪</div>
+            <span class="card-tag">Chef's Pick</span>
+          </div>
+          <h3>Grilled Oysters</h3>
+          <p>Wood-fired with smoked butter, shallot vinegar &amp; micro herbs.</p>
+          <div class="card-footer">
+            <span class="price">₹ 680</span>
+            <span class="dietary">GF</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="starters">
+          <div class="card-top">
+            <div class="card-emoji">🫙</div>
+          </div>
+          <h3>Burrata &amp; Heirloom Tomato</h3>
+          <p>Aged balsamic reduction, basil oil, toasted sourdough crumble.</p>
+          <div class="card-footer">
+            <span class="price">₹ 520</span>
+            <span class="dietary">V</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="starters">
+          <div class="card-top">
+            <div class="card-emoji">🥩</div>
+          </div>
+          <h3>Wagyu Tataki</h3>
+          <p>Seared A5 wagyu, ponzu gel, crispy capers, pickled daikon.</p>
+          <div class="card-footer">
+            <span class="price">₹ 1,200</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="starters">
+          <div class="card-top">
+            <div class="card-emoji">🫚</div>
+            <span class="card-tag">Seasonal</span>
+          </div>
+          <h3>Char-Roasted Bone Marrow</h3>
+          <p>Chimichurri, pickled mustard seeds, crostini, fleur de sel.</p>
+          <div class="card-footer">
+            <span class="price">₹ 780</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MAINS -->
+    <section class="menu-section" id="mains" data-section="mains">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2>Mains</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card featured" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🥩</div>
+            <span class="card-tag">Signature</span>
+          </div>
+          <h3>45-Day Dry-Aged Ribeye</h3>
+          <p>Truffle jus, roasted bone marrow butter, watercress, pommes dauphinoise.</p>
+          <div class="card-footer">
+            <span class="price">₹ 3,400</span>
+            <span class="dietary">GF</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🐟</div>
+          </div>
+          <h3>Miso-Glazed Black Cod</h3>
+          <p>Dashi broth, pickled cucumber, tobiko, shiso leaf.</p>
+          <div class="card-footer">
+            <span class="price">₹ 2,100</span>
+            <span class="dietary">GF</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🍄</div>
+            <span class="card-tag">Vegan</span>
+          </div>
+          <h3>Wild Mushroom Risotto</h3>
+          <p>Morel, porcini &amp; chanterelle, saffron, preserved lemon, parmesan crisp.</p>
+          <div class="card-footer">
+            <span class="price">₹ 1,480</span>
+            <span class="dietary">V</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🦆</div>
+          </div>
+          <h3>Duck Leg Confit</h3>
+          <p>Cherry gastrique, potato gratin, braised red cabbage, duck jus.</p>
+          <div class="card-footer">
+            <span class="price">₹ 2,200</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🦞</div>
+            <span class="card-tag">Market Price</span>
+          </div>
+          <h3>Butter-Poached Lobster</h3>
+          <p>Saffron beurre blanc, asparagus tips, lobster bisque foam.</p>
+          <div class="card-footer">
+            <span class="price">₹ 4,200</span>
+            <span class="dietary">GF</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="card-top">
+            <div class="card-emoji">🐑</div>
+          </div>
+          <h3>Rack of Lamb</h3>
+          <p>Herb-crusted, pistachio gremolata, root vegetable mash, rosemary jus.</p>
+          <div class="card-footer">
+            <span class="price">₹ 2,900</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DESSERTS -->
+    <section class="menu-section" id="desserts" data-section="desserts">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2>Desserts</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="desserts">
+          <div class="card-top">
+            <div class="card-emoji">🍫</div>
+            <span class="card-tag">Chef's Pick</span>
+          </div>
+          <h3>Valrhona Lava Cake</h3>
+          <p>70% Guanaja chocolate, vanilla bean ice cream, gold leaf, raspberry coulis.</p>
+          <div class="card-footer">
+            <span class="price">₹ 680</span>
+            <span class="dietary">V</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="desserts">
+          <div class="card-top">
+            <div class="card-emoji">🍋</div>
+          </div>
+          <h3>Lemon Tart Brûlée</h3>
+          <p>Torched Italian meringue, lemon curd, lavender crème fraîche.</p>
+          <div class="card-footer">
+            <span class="price">₹ 580</span>
+            <span class="dietary">V</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="desserts">
+          <div class="card-top">
+            <div class="card-emoji">🍨</div>
+          </div>
+          <h3>Cheese &amp; Honey Board</h3>
+          <p>Aged comté, gorgonzola, brie, truffle honey, walnuts, fig compote.</p>
+          <div class="card-footer">
+            <span class="price">₹ 820</span>
+            <span class="dietary">V</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DRINKS -->
+    <section class="menu-section" id="drinks" data-section="drinks">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2>Drinks</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card" data-category="drinks">
+          <div class="card-top">
+            <div class="card-emoji">🍷</div>
+            <span class="card-tag">Sommelier Pick</span>
+          </div>
+          <h3>Château Margaux 2018</h3>
+          <p>Full-bodied Bordeaux. Notes of black cherry, cedar, and fine tannins.</p>
+          <div class="card-footer">
+            <span class="price">₹ 18,000 <small>/ bottle</small></span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div class="card-top">
+            <div class="card-emoji">🍸</div>
+          </div>
+          <h3>Smoked Old Fashioned</h3>
+          <p>Woodford Reserve, cherry smoked demerara, Angostura, orange zest.</p>
+          <div class="card-footer">
+            <span class="price">₹ 980</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div class="card-top">
+            <div class="card-emoji">🫧</div>
+          </div>
+          <h3>Ember Spritz</h3>
+          <p>House aperol, sparkling wine, blood orange, rosemary &amp; activated charcoal foam.</p>
+          <div class="card-footer">
+            <span class="price">₹ 760</span>
+          </div>
+        </article>
+        <article class="menu-card" data-category="drinks">
+          <div class="card-top">
+            <div class="card-emoji">🫖</div>
+            <span class="card-tag">Non-Alcoholic</span>
+          </div>
+          <h3>Garden Cooler</h3>
+          <p>Cucumber, mint, elderflower, yuzu, sparkling water.</p>
+          <div class="card-footer">
+            <span class="price">₹ 380</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Reservation Banner -->
+  <section class="reserve-banner" id="reserve">
+    <div class="reserve-inner">
+      <p class="reserve-eyebrow">Join Us Tonight</p>
+      <h2>Reserve Your Table</h2>
+      <p class="reserve-sub">Tuesday – Sunday · 6 PM to 11 PM<br/>12 Firewood Lane, Koregaon Park, Pune</p>
+      <a href="tel:+912012345678" class="reserve-btn">+91 20 1234 5678</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Ember &amp; Oak. All rights reserved.</span>
+    <span>Allergen info available on request · Prices incl. taxes</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

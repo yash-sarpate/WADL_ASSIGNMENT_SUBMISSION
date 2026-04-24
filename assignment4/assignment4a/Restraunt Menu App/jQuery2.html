@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodies Hub Premium</title>
+
+    <!-- jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Custom Styling -->
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .premium-header {
+            background: #111 !important;
+            color: #fff !important;
+            border: none !important;
+        }
+
+        .premium-footer {
+            background: #111 !important;
+            color: #ccc !important;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center;
+            background-size: cover;
+            color: white;
+            border-radius: 0px 0px 25px 25px;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .buttons .ui-btn-b{
+            text-align: center;
+            margin-top: 30px;
+            border-radius: 25px;
+        }
+
+        .box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #fff;
+            size: 200px;
+            height: auto;
+            width: 45%;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .menu-img {
+            width: 100%;
+            height: 200px;
+            align-items: center;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            float: right;
+            color: green;
+            font-weight: bold;
+        }
+
+        .ui-btn-b {
+            background: #ff5722 !important;
+            border: none !important;
+        }
+        .ui-btn{
+            background: #ff5722 !important;
+            border: none !important;
+            color: white !important;
+            align-items: center;
+            margin-top: 30px;
+            border-radius: 25px;
+        }
+
+        #bill {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        #bill::before {
+            content: "🧾";
+            font-size: 24px;
+            margin-right: 10px;
+        }
+    </style>
+
+    <script>
+        const prices = {
+            "Poha": 40,
+            "Idli Sambar": 50,
+            "Sandwich": 60,
+            "Veg Thali": 120,
+            "Paneer Butter Masala": 150,
+            "Dal Rice": 100,
+            "Veg Biryani": 140,
+            "Fried Rice": 130
+        };
+
+        function placeOrder() {
+            let name = $("#name").val();
+            let item = $("#item").val();
+            let qty = $("#qty").val();
+
+            if(name === "" || item === "" || qty === "") {
+                alert("Fill all fields!");
+                return;
+            }
+
+            let total = prices[item] * qty;
+
+            $("#bill").html(
+                "<h3>Order Summary</h3>" +
+                "Name: " + name + "<br>" +
+                "Item: " + item + "<br>" +
+                "Quantity: " + qty + "<br><br>" +
+                "<strong>Total: ₹" + total + "</strong>"
+            );
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div data-role="page" id="home">
+
+    <div data-role="header" class="premium-header">
+        <h1>🍴 Foodies Hub</h1>
+    </div>
+
+    <div class="hero">
+        <h2>Delicious Food, Delivered Fast</h2>
+        <p>Experience premium dining at your fingertips</p>
+    </div>
+
+    <div data-role="content" class="buttons">
+        <a href="#menuPage" class="ui-btn ui-btn-b">Explore Menu</a>
+        <a href="#orderPage" class="ui-btn ui-btn-b">Order Now</a>
+        <a href="#contactPage" class="ui-btn ui-btn-b">Contact</a>
+    </div>
+
+    <div data-role="footer" class="premium-footer">
+        <h4>© 2026 Foodies Hub</h4>
+    </div>
+
+</div>
+
+<!-- MENU -->
+<div data-role="page" id="menuPage">
+
+    <div data-role="header" class="premium-header">
+        <h1>Our Menu</h1>
+    </div>
+
+    <div data-role="content" class="box">
+
+        <div class="card">
+            <img src="static/poha.png" class="menu-img">
+            <h3>Poha <span class="price">₹40</span></h3>
+        </div>
+
+        <div class="card">
+            <img src="static/idli.png" class="menu-img">
+            <h3>Idli Sambar <span class="price">₹50</span></h3>
+        </div>
+
+        <div class="card">
+            <img src="static/thali.png" class="menu-img">
+            <h3>Veg Thali <span class="price">₹120</span></h3>
+        </div>
+
+        <div class="card">
+            <img src="static/biryani.png" class="menu-img">
+            <h3>Veg Biryani <span class="price">₹140</span></h3>
+        </div>
+
+    </div>
+
+    <a href="#home" class="ui-btn">Back</a>
+
+</div>
+
+<!-- ORDER -->
+<div data-role="page" id="orderPage">
+
+    <div data-role="header" class="premium-header">
+        <h1>Order Food</h1>
+    </div>
+
+    <div data-role="content">
+
+        <label>Name:</label>
+        <input type="text" id="name">
+
+        <label>Select Item:</label>
+        <select id="item">
+            <option value="">Choose</option>
+            <option>Poha</option>
+            <option>Idli Sambar</option>
+            <option>Sandwich</option>
+            <option>Veg Thali</option>
+            <option>Paneer Butter Masala</option>
+            <option>Dal Rice</option>
+            <option>Veg Biryani</option>
+            <option>Fried Rice</option>
+        </select>
+
+        <label>Quantity:</label>
+        <input type="number" id="qty">
+
+        <button onclick="placeOrder()" class="ui-btn ui-btn-b">Generate Bill</button>
+
+        <div id="bill" style="margin-top:20px;" class="card"></div>
+
+        <a href="#home" class="ui-btn">Back</a>
+
+    </div>
+
+</div>
+
+<!-- CONTACT -->
+<div data-role="page" id="contactPage">
+
+    <div data-role="header" class="premium-header">
+        <h1>Contact Us</h1>
+    </div>
+
+    <div data-role="content" class="card">
+        <h3>📍 Pune</h3>
+        <p>📞 +91 9876543210</p>
+        <p>✉ foodieshub@email.com</p>
+    </div>
+
+    <a href="#home" class="ui-btn">Back</a>
+
+</div>
+
+</body>
+</html>

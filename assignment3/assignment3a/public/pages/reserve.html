@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reserve — Ember & Oak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav nav-page">
+    <a href="/" class="nav-logo">EMBER &amp; OAK</a>
+    <ul class="nav-links">
+      <li><a href="/starters">Starters</a></li>
+      <li><a href="/mains">Mains</a></li>
+      <li><a href="/desserts">Desserts</a></li>
+      <li><a href="/drinks">Drinks</a></li>
+    </ul>
+    <a href="/reserve" class="nav-cta active-cta">Reserve</a>
+  </nav>
+
+  <div class="reserve-page">
+    <div class="reserve-page-inner">
+      <p class="reserve-eyebrow">Join Us Tonight</p>
+      <h1 class="reserve-page-title">Reserve Your Table</h1>
+      <p class="reserve-sub">Tuesday – Sunday · 6 PM to 11 PM<br/>12 Firewood Lane, Koregaon Park, Pune</p>
+
+      <div class="reserve-form-wrap">
+        <div class="reserve-form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" />
+        </div>
+        <div class="reserve-form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 98765 43210" />
+        </div>
+        <div class="reserve-form-row">
+          <div class="reserve-form-group">
+            <label>Date</label>
+            <input type="date" />
+          </div>
+          <div class="reserve-form-group">
+            <label>Time</label>
+            <select>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+              <option>9:30 PM</option>
+              <option>10:00 PM</option>
+            </select>
+          </div>
+          <div class="reserve-form-group">
+            <label>Guests</label>
+            <select>
+              <option>1</option>
+              <option selected>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6+</option>
+            </select>
+          </div>
+        </div>
+        <div class="reserve-form-group">
+          <label>Special Requests</label>
+          <textarea placeholder="Dietary requirements, celebrations, seating preferences…"></textarea>
+        </div>
+        <button class="reserve-submit" onclick="handleReserve(this)">Confirm Reservation</button>
+        <p class="reserve-or">or call us directly at <a href="tel:+912012345678">+91 20 1234 5678</a></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>© 2026 Ember &amp; Oak. All rights reserved.</span>
+    <span>Allergen info available on request · Prices incl. taxes</span>
+  </footer>
+  <script src="/js/main.js"></script>
+  <script>
+    function handleReserve(btn) {
+      btn.textContent = '✓ Reservation Received';
+      btn.style.background = 'var(--ember)';
+      btn.disabled = true;
+    }
+  </script>
+</body>
+</html>

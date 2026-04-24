@@ -1,0 +1,49 @@
+<div class="profile-container">
+  <div *ngIf="user; else noUser" class="profile-card">
+    <div class="profile-header">
+      <div class="profile-avatar">
+        <span class="avatar-icon">👤</span>
+      </div>
+      <div class="profile-info">
+        <h2 class="profile-name">{{ user?.username }}</h2>
+        <p class="profile-status">Active Member</p>
+      </div>
+    </div>
+
+    <div class="profile-details">
+      <div class="detail-item">
+        <span class="detail-label">📧 Email Address</span>
+        <span class="detail-value">{{ user?.email }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">🆔 Username</span>
+        <span class="detail-value">{{ user?.username }}</span>
+      </div>
+
+      <div class="detail-item">
+        <span class="detail-label">✅ Account Status</span>
+        <span class="detail-value status-active">Active</span>
+      </div>
+    </div>
+
+    <div class="profile-actions">
+      <button (click)="auth.logout()" class="btn btn-logout">
+        <span class="btn-icon">🚪</span> Sign Out
+      </button>
+    </div>
+  </div>
+
+  <ng-template #noUser>
+    <div class="no-user-container">
+      <div class="no-user-card">
+        <div class="no-user-icon">🔒</div>
+        <h2>Access Restricted</h2>
+        <p>Please log in to view your profile</p>
+        <a routerLink="/login" class="btn btn-primary">
+          <span class="btn-icon">🔑</span> Go to Login
+        </a>
+      </div>
+    </div>
+  </ng-template>
+
